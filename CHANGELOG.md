@@ -2,6 +2,14 @@
 
 This changelog documents published GitHub releases. For subsequent releases, entries reflect the verified differences between each release tag and the immediately preceding published tag. The first published release is described from the tagged source tree.
 
+## 1.0.5 - 2026-11-24
+
+- Corrected Privacy API context discovery using user attribution records and improved compatibility with Moodle 4.5 and 5.3.
+- Normalized context IDs in privacy regression tests for cross-database compatibility.
+- Updated the activity icon and added a coordinated vulnerability reporting policy.
+
+**Comparison:** [1.0.4...1.0.5](https://github.com/EduardoKrausME/moodle-mod_projectboard/compare/1.0.4...1.0.5)
+
 ## 1.0.4 - 2026-11-14
 
 - Extended Privacy API metadata to cover grading attribution.
